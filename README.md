@@ -5,7 +5,6 @@
 ## About Me
 - Currently a student at University of Glasgow 
 - I’m interested in Data Science, Low-Level Programming, and Functional Programming
-- I’m currently learning Rust
 
 ## Tech Stack
 
